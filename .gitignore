@@ -1,0 +1,15 @@
+.build/
+.swiftpm/
+.DS_Store
+*.xcodeproj/
+*.xcworkspace/
+*.enc
+*.log
+*.sock
+.env
+.env.*
+!.env.example
+!.env.tpl
+dist/
+*.zip
+*.dmg
